@@ -1,0 +1,11 @@
+/* the styles for the header */ 
+#myHeader {
+    text-align: center;
+    background-color:gray; 
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-size: xx-large;
+}
+
+h3 {
+    font-size: 18px;
+}
